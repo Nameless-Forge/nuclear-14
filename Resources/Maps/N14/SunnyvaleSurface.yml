@@ -198,6 +198,13 @@ entities:
     - type: PhysicsMap
     - type: GridTree
     - type: MovedGrids
+    - type: NCCloudLayer
+      opacity: 0.8
+      scale: 3
+      tint: '#F8F4E0FF'
+      driftSpeed: 0.25
+      driftSpeedVariance: 0.1
+      respectWeatherBlockers: true
     - type: Broadphase
     - type: OccluderTree
     - type: MapGrid
